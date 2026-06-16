@@ -1,0 +1,21 @@
+# Dependencias
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Variaveis de ambiente
+.env
+.env.*
+
+# Caches / temporarios
+.cache/
+*.tmp
+coverage/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
